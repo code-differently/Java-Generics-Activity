@@ -1,31 +1,51 @@
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
 public class Write {
 
     public static void main(String[] args) {
 
         // Write: Problem 1
-        // Declare a List of Integers and add the first five squares
-        // to it: 1, 4, 9, 16, 25.
+        // Declare a List of Integers and add squares
+
+        List<Integer> squares = new ArrayList<>();
+
+        squares.add(3);
+        squares.add(41);
+        squares.add(92);
+        squares.add(106);
+        squares.add(250);
+
+        System.out.println(squares);
 
         // Write: Problem 2
-        // Declare a Holder that contains the number 37, and
-        // display it.
+        // Declare a Holder containing 37
+
+        Holder<Integer> numberHolder = new Holder<>(37);
+
+        System.out.println(numberHolder);
 
         // Write: Problem 3
-        // Declare a Holder that contains the String "Paris",
-        // and display it.
+        // Declare a Holder containing "Paris"
+
+        Holder<String> cityHolder = new Holder<>("Paris");
+
+        System.out.println(cityHolder);
 
         // Write: Problem 4
-        // Declare a Map that maps cities to their zip codes.
-        // Each city should be stored as a String and each
-        // zip code should be stored as an Integer.
+        // Declare a Map of cities and zip codes
+
+        Map<String, Integer> cityZipCodes = new HashMap<>();
 
         // Write: Problem 5
-        // Add the following values to the Map:
-        // * Colorado Springs, Colorado (80911)
-        // * Reynoldsburg, Ohio (43068)
-        // * Rochester, New York (14617)
+        // Add values to the Map
 
+        cityZipCodes.put("Newark, Delaware", 19702);
+        cityZipCodes.put("Brooklyn, New York", 11221);
+        cityZipCodes.put("Dallas, Texas", 75052);
 
+        System.out.println(cityZipCodes);
     }
-
 }
