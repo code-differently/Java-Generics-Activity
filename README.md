@@ -12,6 +12,16 @@ A few terms you should know. Research definitions for the following terms if you
 - Wrapper
 - Diamond Operator
 
+### Step 1 Definitions
+
+- Generics: A Java feature that lets classes, interfaces, and methods work with parameterized types, improving type safety and reducing casts.
+- Type Parameters: Placeholder type names (such as T, E, K, V) used in generic declarations and replaced with real types at use time.
+- Boxing: Converting a primitive value (like int) into its wrapper object (Integer).
+- Unboxing: Converting a wrapper object (like Integer) back into its primitive value (int).
+- Autoboxing: Automatic boxing done by the compiler, such as converting int to Integer when needed.
+- Wrapper: An object type that represents a primitive (Integer, Double, Boolean, etc.).
+- Diamond Operator: The <> syntax used with constructors to infer generic types from the variable declaration.
+
 ## Step 2: Read
 
 Read the code examples provided for you in `Read.java` and `Holder.java` and perform the following steps on each problem:
