@@ -4,13 +4,115 @@
 
 A few terms you should know. Research definitions for the following terms if you are unfamilar with them.
 
-- Generics
-- Type Parameters
-- Boxing
+- Generics allow classes, interfaces, and methods to work with different data types while providing type safety. Benefits: compile-time type checking, no explicit casting, reusable code, safer collections.
+Without generics:
+Example:
+ArrayList list = new ArrayList();
+list.add("Hello");
+String s = (String) list.get(0);
+
+With generics:
+Example
+ArrayList<String> list = new ArrayList<>();
+list.add("Hello");
+String s = list.get(0);
+--------------------------
+- Type parameters are placeholders for data types in generics.
+Common symbols:
+T → Type
+E → Element
+K → Key
+V → Value
+
+Example:
+
+class Box<T> {
+    T value;
+
+    void setValue(T value) {
+        this.value = value;
+    }
+
+    T getValue() {
+        return value;
+    }
+}
+Usage:
+
+Box<String> box = new Box<>();
+box.setValue("Java");
+String value = box.getValue();
+
+-------------------------
+- Boxing: is converting a primitive type into its corresponding wrapper object manually.
+
+Example:
+
+int num = 5;
+Integer obj = Integer.valueOf(num);
+
+Primitive → Object
+----------------------
 - Unboxing
-- Autoboxing
-- Wrapper
-- Diamond Operator
+
+Unboxing converts a wrapper object back to a primitive type manually.
+
+Example:
+
+Integer obj = Integer.valueOf(10);
+int num = obj.intValue();
+
+Object → Primitive
+----------------------------
+
+- Autoboxing is automatic conversion from primitive to wrapper class by Java.
+
+Example:
+
+int num = 20;
+Integer obj = num;   // Autoboxing
+
+Java automatically uses:
+
+Integer.valueOf(num)
+----------------------------
+- Wrapper classes convert primitive data types into objects.
+Primitive   Wrapper Class
+byte        Byte
+short       Short
+int         Integer
+long        Long
+float       Float
+double      Double
+char        Character
+boolean     Boolean
+
+Example:
+Integer num = 100;Double price = 25.5;
+
+Why wrappers are useful: Collections require objects, Utility methods available, Used in generics
+
+----------------------------------
+Diamond Operator (<>)
+Introduced in Java 7.
+The diamond operator lets Java infer generic types automatically.
+Without diamond operator:
+ArrayList<String> list = new ArrayList<String>();
+With diamond operator:
+ArrayList<String> list = new ArrayList<>();
+Benefits: Cleaner code, Less repetition, Better readability
+----------------------------
+Quick Summary Table
+Concept               Purpose
+Generics              Type-safe reusable code
+Type Parameters.      Placeholder for types
+Boxing                Primitive → Wrapper object
+Unboxing              Wrapper object → Primitive
+Autoboxing            Automatic primitive → object conversion
+Wrapper Classes       Object versions of primitives
+Diamond Operator      Simplifies generic syntax
+-----------------------------
+
 
 ## Step 2: Read
 
