@@ -44,6 +44,7 @@ public class Create {
         canada.put("Vancouver", 2300000);
         canada.put("Calgary", 1200000);
         world.add(canada);
+        
 
 
         // Create: Problem 4

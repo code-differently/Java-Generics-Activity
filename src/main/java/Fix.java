@@ -4,6 +4,7 @@ import java.util.List;
 public class Fix {
     public static void main(String[] args) {
 
+
         //Fix: Problem 1
         // bug 1: missing diamond operator on ArrayList - IDE says "ArrayList is a raw type. References to generic type ArrayList<E> should be parameterized"
         // bug 2: v is a List<String> so v.get(0) returns a String, can't cast it to Integer - IDE says "Cannot cast from String to Integer"
@@ -16,6 +17,7 @@ public class Fix {
         List<Integer> myNumbers = new ArrayList<>();
         myNumbers.add(3);
 
+        
         //Fix: Problem 3
         // bug 1: Holder<Integer> says it holds an Integer but we passed a String, the type parameter needs to match what we're storing
         // bug 2: casting holder1.getValue() to Integer would crash at runtime since the value is actually a String, removed the cast
